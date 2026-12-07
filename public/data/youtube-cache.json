@@ -1,8 +1,17 @@
 {
-  "fetchedAt": "2026-11-30T20:35:59.428Z",
+  "fetchedAt": "2026-12-07T21:07:02.255Z",
   "source": "YouTube",
   "sourceUrl": "https://www.youtube.com/results?search_query=NYC+wine",
   "videos": [
+    {
+      "videoId": "RXsDxS4pRAw",
+      "title": "NYC's Sauced Has the Blueprint for a New Kind of Wine Bar | I Know a Place",
+      "channelTitle": "InsideHook",
+      "publishedAt": "2025-11-10T12:01:02Z",
+      "publishedRelative": "1y ago",
+      "thumbnail": "https://i.ytimg.com/vi/RXsDxS4pRAw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RXsDxS4pRAw"
+    },
     {
       "videoId": "WtIW_uVL1pc",
       "title": "NYC Wine & Food Festival #infoversedaily",
@@ -11,6 +20,15 @@
       "publishedRelative": "1y ago",
       "thumbnail": "https://i.ytimg.com/vi/WtIW_uVL1pc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WtIW_uVL1pc"
+    },
+    {
+      "videoId": "8QRUBFiCKpo",
+      "title": "Manhattan Wine Auction 2025",
+      "channelTitle": "VOX Productions",
+      "publishedAt": "2025-07-21T20:48:34Z",
+      "publishedRelative": "1y ago",
+      "thumbnail": "https://i.ytimg.com/vi/8QRUBFiCKpo/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8QRUBFiCKpo"
     },
     {
       "videoId": "ocRGisyE9Vs",
@@ -22,6 +40,15 @@
       "url": "https://www.youtube.com/watch?v=ocRGisyE9Vs"
     },
     {
+      "videoId": "0EwWhV2psF4",
+      "title": "Tuscan Friendsgiving - NYC Ft. Uccelliera 🍷",
+      "channelTitle": "Wyatt",
+      "publishedAt": "2026-11-25T22:46:20Z",
+      "publishedRelative": "1w ago",
+      "thumbnail": "https://i.ytimg.com/vi/0EwWhV2psF4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0EwWhV2psF4"
+    },
+    {
       "videoId": "dW3LuXo4XZE",
       "title": "In NYC for Work? A World-Class Wine Bar You Can Expense | I Know A Place",
       "channelTitle": "InsideHook",
@@ -31,47 +58,11 @@
       "url": "https://www.youtube.com/watch?v=dW3LuXo4XZE"
     },
     {
-      "videoId": "6sdbfdz8564",
-      "title": "BEST WINE BAR IN NYC? INTERVIEW WITH @supervinobros",
-      "channelTitle": "Beli App",
-      "publishedAt": "2025-09-20T14:00:24Z",
-      "publishedRelative": "1y ago",
-      "thumbnail": "https://i.ytimg.com/vi/6sdbfdz8564/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6sdbfdz8564"
-    },
-    {
-      "videoId": "0EwWhV2psF4",
-      "title": "Tuscan Friendsgiving - NYC Ft. Uccelliera 🍷",
-      "channelTitle": "Wyatt",
-      "publishedAt": "2026-11-25T22:46:20Z",
-      "publishedRelative": "4d ago",
-      "thumbnail": "https://i.ytimg.com/vi/0EwWhV2psF4/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=0EwWhV2psF4"
-    },
-    {
-      "videoId": "OnTwaowAgVs",
-      "title": "New York City Wine & Food Festival | October 15-19, 2025",
-      "channelTitle": "New York City Wine & Food Festival",
-      "publishedAt": "2025-09-03T20:44:28Z",
-      "publishedRelative": "1y ago",
-      "thumbnail": "https://i.ytimg.com/vi/OnTwaowAgVs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=OnTwaowAgVs"
-    },
-    {
-      "videoId": "G9hfWRZWy8Y",
-      "title": "The Apartment Wine Bar!!! #food #cooking #nyc #wine #winebar #hosting #event #nehasdinnerparty",
-      "channelTitle": "Neha",
-      "publishedAt": "2026-01-24T03:27:21Z",
-      "publishedRelative": "10mo ago",
-      "thumbnail": "https://i.ytimg.com/vi/G9hfWRZWy8Y/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=G9hfWRZWy8Y"
-    },
-    {
       "videoId": "180vDLz67fM",
       "title": "NYC Wine Bar with Live Music | Hanging Glasses & Chic Vibes",
       "channelTitle": "Travel Boy",
       "publishedAt": "2026-01-06T18:00:03Z",
-      "publishedRelative": "10mo ago",
+      "publishedRelative": "11mo ago",
       "thumbnail": "https://i.ytimg.com/vi/180vDLz67fM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=180vDLz67fM"
     },
@@ -85,40 +76,13 @@
       "url": "https://www.youtube.com/watch?v=Hl5XNBEBDoo"
     },
     {
-      "videoId": "xMcaDhbeXos",
-      "title": "18th annual NYC Wine and Food Festival held at the South Street Seaport",
-      "channelTitle": "CBS New York",
-      "publishedAt": "2025-10-19T23:24:31Z",
+      "videoId": "6sdbfdz8564",
+      "title": "BEST WINE BAR IN NYC? INTERVIEW WITH @supervinobros",
+      "channelTitle": "Beli App",
+      "publishedAt": "2025-09-20T14:00:24Z",
       "publishedRelative": "1y ago",
-      "thumbnail": "https://i.ytimg.com/vi/xMcaDhbeXos/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xMcaDhbeXos"
-    },
-    {
-      "videoId": "8QRUBFiCKpo",
-      "title": "Manhattan Wine Auction 2025",
-      "channelTitle": "VOX Productions",
-      "publishedAt": "2025-07-21T20:48:34Z",
-      "publishedRelative": "1y ago",
-      "thumbnail": "https://i.ytimg.com/vi/8QRUBFiCKpo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8QRUBFiCKpo"
-    },
-    {
-      "videoId": "JLHIJqGE9LI",
-      "title": "4 of my favorite wine bars in Manhattan 🍷🍷    @parcellewine  @spes.nyc   @babysips.nyc  @skinconta",
-      "channelTitle": "Max & Russ",
-      "publishedAt": "2025-08-11T20:50:11Z",
-      "publishedRelative": "1y ago",
-      "thumbnail": "https://i.ytimg.com/vi/JLHIJqGE9LI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=JLHIJqGE9LI"
-    },
-    {
-      "videoId": "MWANvIPMR6g",
-      "title": "🍷 NYC Wine Bars I Visited for Emotional Support",
-      "channelTitle": "Wine Sinner",
-      "publishedAt": "2026-06-04T12:01:31Z",
-      "publishedRelative": "5mo ago",
-      "thumbnail": "https://i.ytimg.com/vi/MWANvIPMR6g/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MWANvIPMR6g"
+      "thumbnail": "https://i.ytimg.com/vi/6sdbfdz8564/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6sdbfdz8564"
     },
     {
       "videoId": "nO05oUF8e_I",
@@ -130,31 +94,13 @@
       "url": "https://www.youtube.com/watch?v=nO05oUF8e_I"
     },
     {
-      "videoId": "RXsDxS4pRAw",
-      "title": "NYC's Sauced Has the Blueprint for a New Kind of Wine Bar | I Know a Place",
-      "channelTitle": "InsideHook",
-      "publishedAt": "2025-11-10T12:01:02Z",
-      "publishedRelative": "1y ago",
-      "thumbnail": "https://i.ytimg.com/vi/RXsDxS4pRAw/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RXsDxS4pRAw"
-    },
-    {
-      "videoId": "0cZRj4IcY0A",
-      "title": "How a 27-Year-Old Immigrant Built a NYC Wine Bar From Nothing | Mamali NYC",
-      "channelTitle": "WOW Brand",
-      "publishedAt": "2026-05-28T20:19:08Z",
+      "videoId": "MWANvIPMR6g",
+      "title": "🍷 NYC Wine Bars I Visited for Emotional Support",
+      "channelTitle": "Wine Sinner",
+      "publishedAt": "2026-06-04T12:01:31Z",
       "publishedRelative": "6mo ago",
-      "thumbnail": "https://i.ytimg.com/vi/0cZRj4IcY0A/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=0cZRj4IcY0A"
-    },
-    {
-      "videoId": "Ai8yWR_k0M4",
-      "title": "EVERYTHING WE ATE AT THE NYCWFF GRAND TASTING 2025 | Pt. 2",
-      "channelTitle": "Amy Zhong",
-      "publishedAt": "2025-10-21T21:09:52Z",
-      "publishedRelative": "1y ago",
-      "thumbnail": "https://i.ytimg.com/vi/Ai8yWR_k0M4/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Ai8yWR_k0M4"
+      "thumbnail": "https://i.ytimg.com/vi/MWANvIPMR6g/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=MWANvIPMR6g"
     },
     {
       "videoId": "NFxn81bpt2s",
@@ -166,22 +112,76 @@
       "url": "https://www.youtube.com/watch?v=NFxn81bpt2s"
     },
     {
-      "videoId": "DAs6-f70x5A",
-      "title": "Only Georgian Restaurant Participating in New York City Wine and Food Festival 2025! #nycwff",
-      "channelTitle": "Chito Gvrito NYC",
-      "publishedAt": "2025-10-11T19:33:52Z",
-      "publishedRelative": "1y ago",
-      "thumbnail": "https://i.ytimg.com/vi/DAs6-f70x5A/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=DAs6-f70x5A"
+      "videoId": "i_i-4smUdn0",
+      "title": "NYC Wine & Dining Experience #ayzanyc",
+      "channelTitle": "Ayza Wine & Chocolate Bar",
+      "publishedAt": "2026-04-21T08:42:49Z",
+      "publishedRelative": "7mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/i_i-4smUdn0/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=i_i-4smUdn0"
     },
     {
-      "videoId": "LtOn1wXU5QQ",
-      "title": "Bunnan for NYC Wine & Food Festival 2026! #foodie #short",
-      "channelTitle": "Nadege Fleurimond",
-      "publishedAt": "2026-10-13T14:55:47Z",
+      "videoId": "OnTwaowAgVs",
+      "title": "New York City Wine & Food Festival | October 15-19, 2025",
+      "channelTitle": "New York City Wine & Food Festival",
+      "publishedAt": "2025-09-03T20:44:28Z",
+      "publishedRelative": "1y ago",
+      "thumbnail": "https://i.ytimg.com/vi/OnTwaowAgVs/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OnTwaowAgVs"
+    },
+    {
+      "videoId": "YEH9-ZYs5GU",
+      "title": "I’ll take my wine from a window my day.🍷 #williamsburg #brooklyn #nyc #wine",
+      "channelTitle": "Don’t Sit Home",
+      "publishedAt": "2025-07-23T02:33:04Z",
+      "publishedRelative": "1y ago",
+      "thumbnail": "https://i.ytimg.com/vi/YEH9-ZYs5GU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YEH9-ZYs5GU"
+    },
+    {
+      "videoId": "G9hfWRZWy8Y",
+      "title": "The Apartment Wine Bar!!! #food #cooking #nyc #wine #winebar #hosting #event #nehasdinnerparty",
+      "channelTitle": "Neha",
+      "publishedAt": "2026-01-24T03:27:21Z",
+      "publishedRelative": "10mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/G9hfWRZWy8Y/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=G9hfWRZWy8Y"
+    },
+    {
+      "videoId": "D3ICQSRRQ2c",
+      "title": "what are your favorite book lounges/bars? #cozynights #winebar  #funny",
+      "channelTitle": "Banjo",
+      "publishedAt": "2025-01-13T14:30:06Z",
+      "publishedRelative": "1y ago",
+      "thumbnail": "https://i.ytimg.com/vi/D3ICQSRRQ2c/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=D3ICQSRRQ2c"
+    },
+    {
+      "videoId": "By3jMTTJIhQ",
+      "title": "Inside NYC’s Wine & Restaurant Scene | SWURL News Ep. 002",
+      "channelTitle": "SWURL",
+      "publishedAt": "2026-10-15T12:48:11Z",
       "publishedRelative": "1mo ago",
-      "thumbnail": "https://i.ytimg.com/vi/LtOn1wXU5QQ/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=LtOn1wXU5QQ"
+      "thumbnail": "https://i.ytimg.com/vi/By3jMTTJIhQ/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=By3jMTTJIhQ"
+    },
+    {
+      "videoId": "gpl5c_PwAGg",
+      "title": "Manhattan Wine Auction Set-Up Timelapse",
+      "channelTitle": "MBEF",
+      "publishedAt": "2026-02-27T05:35:41Z",
+      "publishedRelative": "9mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/gpl5c_PwAGg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gpl5c_PwAGg"
+    },
+    {
+      "videoId": "xMcaDhbeXos",
+      "title": "18th annual NYC Wine and Food Festival held at the South Street Seaport",
+      "channelTitle": "CBS New York",
+      "publishedAt": "2025-10-19T23:24:31Z",
+      "publishedRelative": "1y ago",
+      "thumbnail": "https://i.ytimg.com/vi/xMcaDhbeXos/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xMcaDhbeXos"
     }
   ]
 }
