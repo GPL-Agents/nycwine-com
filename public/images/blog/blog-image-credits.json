@@ -144,6 +144,14 @@
                        "source_url":  "https://www.pexels.com/photo/glasses-with-champagne-for-new-year-celebration-12932653/",
                        "subject_verified":  "Two champagne flutes with a champagne bottle in a festive New Year setting",
                        "verified_with":  "google/gemini-3.1-pro-preview image check, 2026-12-01"
+                   },
+                   {
+                       "file":  "/images/blog/wine-shop-counter-holiday-bottles.jpg",
+                       "source":  "Rawpixel",
+                       "license":  "CC0 1.0 public domain dedication",
+                       "source_url":  "https://www.rawpixel.com/image/5938420/wine-shop",
+                       "subject_verified":  "Wine shop counter with red wine bottles, a gift-boxed bottle, decanter and glasses",
+                       "verified_with":  "google/gemini-3.8-flash image check, 2026-12-08"
                    }
                ]
 }
