@@ -4,6 +4,116 @@
       "source": "/blog/stars-wine-lists-summer-sip-nyc-wine-july-2026",
       "destination": "/blog/nyc-wine-new-openings-first-looks-hidden-gems-july-2026",
       "permanent": true
+    },
+    {
+      "source": "/WineBars",
+      "destination": "/bars",
+      "permanent": true
+    },
+    {
+      "source": "/WineBars/:path*",
+      "destination": "/bars",
+      "permanent": true
+    },
+    {
+      "source": "/WineStores",
+      "destination": "/stores",
+      "permanent": true
+    },
+    {
+      "source": "/WineStores/:path*",
+      "destination": "/stores",
+      "permanent": true
+    },
+    {
+      "source": "/Wines",
+      "destination": "/wineries",
+      "permanent": true
+    },
+    {
+      "source": "/Wines/:path*",
+      "destination": "/wineries",
+      "permanent": true
+    },
+    {
+      "source": "/Events",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/Events/:path*",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/Bars",
+      "destination": "/bars",
+      "permanent": true
+    },
+    {
+      "source": "/Bars/:path*",
+      "destination": "/bars",
+      "permanent": true
+    },
+    {
+      "source": "/Stores",
+      "destination": "/stores",
+      "permanent": true
+    },
+    {
+      "source": "/Stores/:path*",
+      "destination": "/stores",
+      "permanent": true
+    },
+    {
+      "source": "/Wineries",
+      "destination": "/wineries",
+      "permanent": true
+    },
+    {
+      "source": "/Wineries/:path*",
+      "destination": "/wineries",
+      "permanent": true
+    },
+    {
+      "source": "/Blog",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/:path*",
+      "destination": "/blog/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/Social",
+      "destination": "/social",
+      "permanent": true
+    },
+    {
+      "source": "/About",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/Advertise",
+      "destination": "/advertise",
+      "permanent": true
+    },
+    {
+      "source": "/Map",
+      "destination": "/map",
+      "permanent": true
+    },
+    {
+      "source": "/News",
+      "destination": "/news",
+      "permanent": true
+    },
+    {
+      "source": "/Search",
+      "destination": "/search",
+      "permanent": true
     }
   ]
 }
